@@ -1,0 +1,54 @@
+<DOCTYPE html>
+  <html lang="pt-br">
+
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+
+    <title>Gerenciador de tarefas</title>
+  </head>
+  
+  <body>
+      <h2>Listagem de tarefas</h2>
+
+    <a href="index.html">
+      <button>Voltar para cadastro</button>
+    </a>
+  
+      <div id="contadores"> 
+        <p>Total: <span id="total">0</span></p>
+        <p>Pendentes: <span id="pendentes">0</span></p>
+        <p>Em andamento: <span id="andamento">0</span></p>
+        <p>Concluídas: <span id="concluidas">0</span></p>
+      </div>
+
+    </a>
+
+     <br> 
+    <div id="filtro-tarefas">
+      <label for="filtro-status">Filtrar por status:</label>
+      <select name="filtro-status" id="filtro-status">
+        <option value="">Todos</option>
+        <option value="pendente">Pendente</option>
+        <option value="em-andamento">Em andamento</option>
+        <option value="concluida">Concluída</option>
+      </select>
+   </div>
+
+    <table id="tabela-tarefas">
+      <thead>
+        <tr>
+          <th>Nome</th>
+          <th>Responsável</th>
+          <th>Prioridade</th>
+          <th>Status</th>
+          <th>Descrição</th>  
+          <th>Ações</th>
+        </tr>
+      </thead>
+
+  </body>
+
+  </html>

@@ -1,0 +1,97 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: #f4f4f4;
+  padding: 20px;
+}
+
+h2 {
+  margin-bottom: 15px;
+}
+
+#contadores {
+  display: flex;
+  gap: 15px;
+  margin-top: 20px;
+}
+
+#contadores p {
+  background: white;
+  padding: 10px 15px;
+  border-radius: 5px;
+}
+
+form {  
+  background: white;
+  padding: 20px;
+  border-radius: 10px;
+  margin-top: 20px;
+}
+
+label {
+  display: block;
+  margin-bottom: 5px;
+}
+
+input[type=text],
+textarea,
+select {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 15px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+}
+
+button,
+input[type=submit] {
+  background: #4da6ff;
+  color: white;
+  border: none;
+  padding: 10px 15px;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+button:hover,
+input[type=submit]:hover {
+  background: #3399ff;
+}
+
+a button {
+  margin-bottom: 15px;
+}
+
+table {
+  width: 100%;
+  margin-top: 20px;
+  border-collapse: collapse;
+  background: white;
+}
+
+th {
+  background: #4da6ff;
+  color: white;
+}
+
+th,
+td {
+  padding: 12px;
+  border: 1px solid #ddd;
+  text-align: left;
+}
+
+td button {
+  width: auto;
+  margin-right: 5px;
+  padding: 7px 10px;
+}
+
+td button:last-child {
+  background: red;
+}
